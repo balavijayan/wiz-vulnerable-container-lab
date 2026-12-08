@@ -10,7 +10,7 @@ env:
   WIZ_CLIENT_SECRET: ${{ secrets.WIZ_CLIENT_SECRET }}
   IAC_POLICY: "Default IaC policy"        # exact name of your custom IaC policy
   IMAGE_POLICY: "test_block"    # exact name of your custom image policy
-  IMAGE_NAME: "myapp:${{ github.sha }}"
+  IMAGE_NAME: "${{ github.sha }}"
 
 jobs:
   wiz-iac:
